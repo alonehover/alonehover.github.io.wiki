@@ -5,3 +5,6 @@
 
 查看上传版本
 ```` code-push deployment history h5app Staging ```` 
+
+参考文档
+> http://blog.csdn.net/oiken/article/details/50279871
