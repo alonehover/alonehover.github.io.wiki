@@ -2,3 +2,6 @@
 
 > Staging    ```QylZsnecCI2p0zoJPkneHjniZOD-4y1WzLzHW```
 
+
+查看上传版本
+```` code-push deployment history h5app Staging ```` 
